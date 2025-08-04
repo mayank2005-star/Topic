@@ -1,0 +1,144 @@
+.threebox{
+    display: flex;
+    justify-content: space-between;
+}
+.box_wrap{
+    width: 440px;
+    height: 390px;
+    padding: 30px;
+    border-radius: 30px;
+    box-sizing: border-box;
+    margin-right: 30px;
+    transition: 0.5s;
+    cursor: pointer;
+    margin-top: 30px;
+   box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+   margin-bottom: 100px;
+}
+/* .box_wrap img{
+    width: 100%;
+    height: 400px; 
+} */
+.titl_num{
+    display: flex;
+    justify-content: space-between;
+}
+.titl_num p {
+    background-color: #00B0FF;
+    height: 30px;
+    width: 30px;
+    text-align: center;
+    align-content: center;
+    color: white;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: bold;
+}
+.box_wrap img {
+    width: 355px;
+    height: 220px;
+    align-self: center;
+    justify-content: center;
+    align-self: center;
+    align-content: center;
+    margin: 0 auto;
+    text-align: center;
+    align-items: center;
+    padding-top: 0;
+}
+.grayline{
+    font-size: 20px;
+    padding: 10px 0;
+    line-height: 30px;
+    letter-spacing: 1px;
+    color: gray;
+}
+.titl_num h2{
+    font-size: 30px;
+    font-weight: 500;
+}
+/* Marketing */
+.mainMarketing .titl_num p{
+    background-color: #f50057;
+}
+/* music */
+.mainMusic .titl_num p{
+    background-color: #F9A826;
+}
+/* finance */
+.mainFinance{
+    display: flex;
+    justify-content: space-between;
+}
+.twobox{
+   width: 49%;
+    height: 390px;
+    padding: 30px;
+    border-radius: 30px;
+    box-sizing: border-box;
+    margin-right: 30px;
+    transition: 0.5s;
+    cursor: pointer;
+    margin-top: 30px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    margin-bottom: 70px;
+}
+.twobox img{
+    width: 550px;
+    height: 270px;
+}
+.tttwoboxtitle{
+    display: flex;
+    justify-content: space-between;
+}
+.tttwoboxtitle h2{
+    font-size: 30px;
+    font-weight: 500;
+}
+.tttwoboxtitle p {
+    background-color: #00B0FF;
+    height: 30px;
+    width: 30px;
+    text-align: center;
+    align-content: center;
+    color: white;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: bold;
+}
+#ss{
+    color: white;
+    background-image: linear-gradient(15deg, #13547a 0%, #80d0c7 100%);
+}
+#ss p{
+    color: white;
+}
+.btnx{
+        height: 45px;
+    width: 150px;
+    /* align-items: center; */
+    /* align-content: center; */
+    /* align-self: center; */
+    border: none;
+    border-radius: 30px;
+    font-size: 17px;
+    font-weight: bold;
+    color: white;
+    background-color: #80d0c7;
+    transition: 0.5s;
+    cursor: pointer;
+}
+.btnx:hover{
+    background-color: #536DFE;
+}
+/* Education */
+.mainEducation{
+    display: flex;
+    justify-content: space-between;
+}
+#mk p{
+    background-color:#80d0c7;
+}
+#mm p{
+    background-color:#80d0c7;
+}

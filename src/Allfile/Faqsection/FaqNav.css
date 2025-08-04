@@ -1,0 +1,15 @@
+.mainFaq{
+    padding: 70px 100px;
+}
+.kll{
+    font-size: 45px;
+    margin-bottom: 30px;
+}
+.faq_wrap{
+    display: flex;
+    justify-content: space-between;
+}
+.faq_wrap img{
+    width: 530px;
+    height: 530px;
+}

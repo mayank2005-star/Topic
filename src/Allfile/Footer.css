@@ -1,0 +1,24 @@
+.mainFooter{
+    padding:100px;
+     display: flex;
+    justify-content: space-between;
+    background-color: #80d0c7;
+}
+.footer_wrap h1{
+    font-size: 32px;
+    transition: 0.5s;
+    cursor: pointer;
+}
+.footer_wrap span{
+    padding: 0 5px;
+    font-weight: bold;
+}
+.footer_wrap h1:hover{
+    color: #fff;
+}
+.mak p{
+    line-height: 30px;
+}
+.footer_wrap h2{
+    color: #1354;
+}

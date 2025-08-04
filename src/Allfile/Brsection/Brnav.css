@@ -1,0 +1,26 @@
+.maya{
+    margin-top: 150px;
+    padding: 0 100px;
+}
+.heading{
+    text-align: center;
+    font-size: 45px;
+    margin-bottom: 30px;
+}
+.br_nav ul {
+    text-align: center;
+    border-bottom: 1px solid #13547a;
+}
+.br_nav a{
+    text-decoration: none;
+    color:#13547a;
+}
+.br_nav ul li{
+    display: inline-block;
+    width: 100px;
+    margin: 0 20PX;
+    height: 70px;
+    align-content: center;
+    font-size: 18px;
+}
+
