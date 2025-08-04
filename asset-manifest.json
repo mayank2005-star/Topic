@@ -1,0 +1,29 @@
+{
+  "files": {
+    "main.css": "/Topic/static/css/main.6b7a6f89.css",
+    "main.js": "/Topic/static/js/main.7ecfe20c.js",
+    "static/js/453.69f3745b.chunk.js": "/Topic/static/js/453.69f3745b.chunk.js",
+    "static/media/faq_graphic.jpg": "/Topic/static/media/faq_graphic.d1d172e90baa9a8691da.jpg",
+    "static/media/2nd.jpg": "/Topic/static/media/2nd.3b16468a30a69c8c4ff2.jpg",
+    "static/media/market3.png": "/Topic/static/media/market3.d456f85d5f88b58f92d4.png",
+    "static/media/music2.png": "/Topic/static/media/music2.79ae14d0628d8d6b2942.png",
+    "static/media/music3.png": "/Topic/static/media/music3.5bea2dad75454362cf7c.png",
+    "static/media/design3.png": "/Topic/static/media/design3.99b56cd8dd31bbb1f265.png",
+    "static/media/market2.png": "/Topic/static/media/market2.da2d432d3f6fcadd7f5e.png",
+    "static/media/design2.png": "/Topic/static/media/design2.ee4e4841db531520e1c0.png",
+    "static/media/market1.png": "/Topic/static/media/market1.82b39621ef23bcb9b3d9.png",
+    "static/media/finance.png": "/Topic/static/media/finance.41adbc30ac73726e90b2.png",
+    "static/media/music1.png": "/Topic/static/media/music1.ce2171f2e01bebd1ab29.png",
+    "static/media/1st.png": "/Topic/static/media/1st.d2dcf37c96ffd51de121.png",
+    "static/media/design1.png": "/Topic/static/media/design1.d2dcf37c96ffd51de121.png",
+    "static/media/educat1.png": "/Topic/static/media/educat1.caea70e5c92877c83972.png",
+    "index.html": "/Topic/index.html",
+    "main.6b7a6f89.css.map": "/Topic/static/css/main.6b7a6f89.css.map",
+    "main.7ecfe20c.js.map": "/Topic/static/js/main.7ecfe20c.js.map",
+    "453.69f3745b.chunk.js.map": "/Topic/static/js/453.69f3745b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6b7a6f89.css",
+    "static/js/main.7ecfe20c.js"
+  ]
+}
